@@ -48,17 +48,12 @@ Complete booking management solution
 - 🎓 Agile Methodology - Edraak
 - 🎓 UX/UI Design Capstone - Satr Platform
 
-## 🎯 Currently
-- 🔭 Working on expanding my full-stack and mobile development skills
-- 🌱 Learning advanced machine learning and AI concepts
-- 👀 Seeking **Summer 2026 internship opportunities** in Software Engineering
-- 💬 Ask me about: Full-Stack Development, Flutter, Machine Learning
+## 🎯 Current Focus
+- 🔭 Building full-stack web applications with Node.js
+- 📱 Developing cross-platform mobile apps with Flutter
+- 🌱 Expanding knowledge in Machine Learning and AI
+- 💼 Preparing for Summer 2026 internship opportunities
 
-## 📊 GitHub Stats
-
-![Danh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=da6h&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=da6h&layout=compact&theme=tokyonight&hide_border=true)
 
 ## 📫 Connect With Me
 
